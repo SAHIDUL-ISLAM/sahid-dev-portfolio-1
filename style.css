@@ -1,0 +1,73 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+.menu{
+    padding: 50px 230px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu h1{
+    font-size: 45px;
+}
+.menu h1 span{
+    color: #FD6E0A;
+}
+.menu nav ul{
+    list-style: none;
+    display: flex;
+    gap: 51px;
+    align-items: center;
+}
+.menu nav ul li a{
+    text-decoration: none;
+    color: #474747;
+
+}
+.menu nav ul li button{
+    background-color: #FD6E0A;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 30px;
+    cursor: pointer;
+}
+.menu nav ul li button a{
+    color: white;
+}
+/* menu end  */
+
+/* hero section  */
+.hero{
+    display: flex;
+    padding: 10px 30px 0px 230px;
+    justify-content: space-between;
+    align-items: center;
+}
+.hero .hero-doc h2{
+    color: #474747;
+    font-size: 45px;
+}
+.hero .hero-doc h1{
+    font-size: 65px;
+}
+.hero .hero-doc p{
+    color: #474747;
+    margin: 20px 0px;
+}
+.hero .hero-doc button{
+    background-color: #FD6E0A;
+    border: 1px solid #FD6E0A;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 10px 20px;
+    color: white;
+    cursor: pointer;
+}
+.hero .hero-doc button:hover{
+    background-color: white;
+    color: #FD6E0A;
+}
